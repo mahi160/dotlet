@@ -25,3 +25,17 @@ detect_os() {
   export PLATFORM
   log "Detected OS: $PLATFORM"
 }
+
+add_alias() {
+  local name="$1"
+  local cmd="$2"
+  local shell_rc="$HOME/.${SHELL##*/}rc"
+
+  if grep -q "^alias $name=" "$shell_rc"; then
+    sed -i.bak "/^alias $name=/c\alias $name='$cmd'" "$shell_rc"
+    log "Updated alias: $name → $cmd"
+  else
+    echo "alias $name='$cmd'" >>"$shell_rc"
+    log "Added alias: $name → $cmd"
+  fi
+}
