@@ -59,6 +59,7 @@ main() {
   install_apps
   install_dmg iina iina
   setup_env
+  source ~/.zshrc
 }
 
 log "Starting dotlet setup..."
