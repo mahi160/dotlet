@@ -72,7 +72,7 @@ EOF
   echo "----------------------------------------"
 
   # Git config
-  setup_git "$key_name" "$user" "$email"
+  # setup_git "$key_name" "$user" "$email"
 }
 
 setup_git() {
