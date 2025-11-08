@@ -26,6 +26,7 @@ declare -ra apps=(
   "mos"       # Smooth scrolling utility for macOS
   "doll"      # Menubar notifications utility
   "caffeine"  # Keeps the display awake
+  "localsend" # Send files between devices
 
   "brave"       # Main browser
   "qbittorrent" # Open-source torrent client
